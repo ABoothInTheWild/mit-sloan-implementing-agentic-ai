@@ -165,9 +165,79 @@ def autonomy_dial():
     save(fig, "03-seduction-of-the-demo/autonomy_dial.png")
 
 
+# Bonus: live session -- immune system responses + impact equation ----------
+def four_responses():
+    fig, ax = canvas(19, 6.6)
+    ax.text(9.5, 6.05, "Four ways an organization responds to something new", ha="center",
+            fontsize=27, weight="bold", color=INK)
+    resp = [("Reject", "kills the idea", GRAY),
+            ("Contain", "quarantines it in\na pilot or lab", "#7d8fa6"),
+            ("Tolerate", "lets it persist,\nunintegrated", BLUE),
+            ("Integrate", "makes it part of\nhow the org works", NAVY)]
+    w, gap, x = 4.1, 0.47, 0.6
+    for i, (t, s, c) in enumerate(resp):
+        box(ax, x, 1.55, w, 2.6, t, s, color=c, tsize=23, ssize=15)
+        if i < len(resp) - 1:
+            arrow(ax, x + w + 0.04, x + w + gap - 0.04, 2.85, GRAY)
+        x += w + gap
+    # bracket over the first two
+    ax.plot([0.6, 0.6, 9.27, 9.27], [4.35, 4.6, 4.6, 4.35], color=GRAY, lw=2.5)
+    ax.text(4.93, 4.85, "where most organizations stop", ha="center", fontsize=16,
+            color=GRAY, style="italic")
+    ax.plot([13.97, 13.97, 18.4, 18.4], [4.35, 4.6, 4.6, 4.35], color=NAVY, lw=2.5)
+    ax.text(16.18, 4.85, "where the advantage is", ha="center", fontsize=16,
+            color=NAVY, style="italic", weight="bold")
+    ax.text(0.6, 0.85, "more defensive", fontsize=16, color=GRAY, weight="bold")
+    ax.text(18.4, 0.85, "more adaptive", fontsize=16, color=NAVY, weight="bold", ha="right")
+    ax.annotate("", xy=(15.7, 0.98), xytext=(3.2, 0.98),
+                arrowprops=dict(arrowstyle="-|>,head_width=0.35,head_length=0.6", lw=2, color=GRAY))
+    ax.text(9.5, 0.2, "Calibrate the response: tolerant of novelty, intolerant of danger.",
+            ha="center", fontsize=15, color=GRAY, style="italic")
+    save(fig, "04-everyone-can-rent-the-model/four_responses.png")
+
+
+def impact_equation():
+    fig, ax = canvas(19, 6.0)
+    ax.text(9.5, 5.45, "The AI Impact Equation", ha="center", fontsize=28, weight="bold", color=INK)
+    ax.text(1.35, 3.2, "Impact", ha="center", va="center", fontsize=26, weight="bold", color=INK)
+    ax.text(2.75, 3.2, "=", ha="center", va="center", fontsize=34, weight="bold", color=INK)
+    terms = [("Model", "the AI capability\nyou deploy", GRAY),
+             ("Mindset", "how your people\nthink and work with it", BLUE),
+             ("Metrics of\nmeaning", "what you count\nas value", NAVY)]
+    w, x = 3.55, 3.3
+    for i, (t, s, c) in enumerate(terms):
+        ax.add_patch(FancyBboxPatch((x, 2.0), w, 2.4, boxstyle="round,pad=0,rounding_size=0.22",
+                                    fc=c, ec="none"))
+        ax.text(x + w / 2, 3.65, t, ha="center", va="center", fontsize=20, weight="bold",
+                color="white", linespacing=1.05)
+        ax.text(x + w / 2, 2.55, s, ha="center", va="center", fontsize=13.5, color="white",
+                linespacing=1.25)
+        x += w
+        if i < len(terms) - 1:
+            ax.text(x + 0.3, 3.2, "×", ha="center", va="center", fontsize=34, weight="bold", color=INK)
+            x += 0.6
+    ax.text(x + 0.35, 3.2, "÷", ha="center", va="center", fontsize=34, weight="bold", color=INK)
+    x += 0.7
+    ax.add_patch(FancyBboxPatch((x, 2.0), 18.4 - x, 2.4, boxstyle="round,pad=0,rounding_size=0.22",
+                                fc=LIGHT, ec="none"))
+    ax.text(x + (18.4 - x) / 2, 3.65, "Friction", ha="center", va="center", fontsize=20,
+            weight="bold", color=INK)
+    ax.text(x + (18.4 - x) / 2, 2.55, "reflexes, slow\nclocks, debt", ha="center", va="center",
+            fontsize=13.5, color=INK, linespacing=1.25)
+    ax.text(3.3 + w / 2, 1.5, "everyone can rent this", ha="center", fontsize=14, color=GRAY,
+            style="italic")
+    ax.text(3.3 + w + 0.6 + w + 0.3, 1.5, "yours to build", ha="center", fontsize=14, color=NAVY,
+            style="italic", weight="bold")
+    ax.text(9.5, 0.55, "The terms multiply, so a zero anywhere is a zero everywhere. Friction divides everything.",
+            ha="center", fontsize=15, color=GRAY, style="italic")
+    save(fig, "04-everyone-can-rent-the-model/impact_equation.png")
+
+
 if __name__ == "__main__":
     reactive_vs_proactive()
     five_decisions()
     threshold_map()
     safeguard_layers()
     autonomy_dial()
+    four_responses()
+    impact_equation()
