@@ -6,9 +6,9 @@ Education.
 
 ## Live session status
 
-**Scheduled for December 9, 2026**, run jointly with the August 31, 2026, October 12, 2026, and November 16, 2026 cohorts. The
-`Live_Session/` folder is currently a placeholder and will be filled in (slides plus recap README) once
-that session happens.
+**Held December 9, 2026:** "10 Foundational AI Principles," run jointly with the
+August 31, October 12, and November 16 cohorts, plus participants from the MIT Sloan AI Adoption program.
+See [`Live_Session/README.md`](./Live_Session/README.md) for the recap and slide deck.
 
 ## Module map
 
@@ -32,8 +32,8 @@ transcripts in its `Downloads/` folder.
 
 * `Module_NN/Downloads/`: lesson PDFs, video/podcast transcripts, and supporting readings
 * `Module_NN/README.md`: the module summary
-* `Live_Session/`: recording/slides and recap README, added once the live session has happened
+* `Live_Session/`: the December 9, 2026 webinar deck (PDF) and its recap README
 
 ## Notes
 
-* This cohort's module content (Modules 0-3) is complete; only the live session remains outstanding.
+* This cohort is complete end to end: all four modules and the live session are wrapped up.

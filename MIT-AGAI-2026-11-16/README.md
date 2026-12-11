@@ -6,9 +6,9 @@ Education.
 
 ## Live session status
 
-**Scheduled for December 9, 2026**, run jointly with the July 20, 2026, August 31, 2026, and October 12,
-2026 cohorts. The `Live_Session/` folder is currently a placeholder and will be filled in (slides plus
-recap README) once that session happens.
+**Held December 9, 2026:** "10 Foundational AI Principles," run jointly with the
+July 20, August 31, and October 12 cohorts, plus participants from the MIT Sloan AI Adoption program.
+See [`Live_Session/README.md`](./Live_Session/README.md) for the recap and slide deck.
 
 ## Module map
 
@@ -20,17 +20,20 @@ recap README) once that session happens.
 * **[Module 2: Designing and Deploying Agentic Systems](./Module_02/README.md)**: memory and learning,
   failure modes and external safeguards, multi-agent and multimodal systems, build-vs-buy-vs-stack,
   human-in-the-loop thresholds, AgentOps, and task decomposition.
+* **[Module 3: Scaling Agentic AI Responsibly](./Module_03/README.md)**: the autonomy spectrum and
+  four-layer safeguard architecture, the "comparison that matters," the shift from code to intent,
+  organizational readiness, multi-agent orchestration research, and agency law, disclosure, bias, and
+  workforce accountability.
 
-Module 3 (Scaling Agentic AI Responsibly) is added when it opens for this cohort. Each module README
-summarizes that module's lesson, media-set, and podcast content, drawn from the transcripts in its
-`Downloads/` folder.
+Each module README summarizes that module's lesson, media-set, and podcast content, drawn from the
+transcripts in its `Downloads/` folder.
 
 ## File organization
 
 * `Module_NN/Downloads/`: lesson PDFs, video/podcast transcripts, and supporting readings
 * `Module_NN/README.md`: the module summary
-* `Live_Session/`: recording/slides and recap README, added once the live session has happened
+* `Live_Session/`: the December 9, 2026 webinar deck (PDF) and its recap README
 
 ## Notes
 
-* Modules 0 (Orientation), 1, and 2 are complete. Module 3 is added when it opens.
+* This cohort is complete end to end: all four modules and the live session are wrapped up.
